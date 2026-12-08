@@ -1,0 +1,20 @@
+# Tested with Python 3.9, CUDA 12.8 (versions used for our experiments).
+torch==2.8.0
+torchvision==0.23.0
+transformers==4.48.0        # PLIP (vinid/plip)
+timm==1.0.30                # UNI and the CONCH ViT trunk
+huggingface_hub==0.36.2
+numpy==1.25.0
+scipy==1.13.1
+scikit-image==0.24.0
+scikit-learn==1.6.1
+opencv-python>=4.10,<4.11
+pillow==11.3.0
+imgaug==0.4.0
+matplotlib==3.9.2
+pandas==2.3.1
+tensorboardX==2.6.4
+openslide-python==1.4.2     # CMIL whole-slide inference (also needs the OpenSlide C library)
+numba==0.60.0               # optional: faster sparse reading of whole-slide masks
+# CONCH (official package; model weights are gated on Hugging Face):
+conch @ git+https://github.com/Mahmoodlab/CONCH.git
