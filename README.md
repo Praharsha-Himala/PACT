@@ -180,9 +180,9 @@ python evaluation/size_crowding_analysis.py --data-root data/NEPTUNE \
 
 ## Acknowledgements
 
-The baselines follow the original Omni-Seg, CoNeMOS and multi-head designs. The CNN adapter follows
-ViT-Adapter, and the decoder follows CLIPSeg. Pretrained encoders: PLIP, CONCH, UNI and Lunit
-(Kang et al., 2023). Please cite the corresponding works when using them.
+Funded by ANR HistoGraph \url{https://doi.org/10.67599/ANR-23-CE45-0038}; ENACT Cluster (Grants ENACT ANR-23-
+IACL-0004) funded by the French program France 2030, the Région Grand Est, the
+European Union; and the Interdisciplinary Thematic Institute HealthTech, as part of the ITI 2021-2028 program of the University of Strasbourg, CNRS and Inserm, which was supported by IdEx Unistra (ANR-10-IDEX-0002) and SFRI (STRAT’US project, ANR-20-SFRI-0012) within the framework of France 2030.
 
 ## License
 
